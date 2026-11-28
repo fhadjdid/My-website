@@ -1,91 +1,233 @@
-<!DOCTYPE>
-<html>
-<head>
-<style>
-  body {
-    background-image: url('https://plus.unsplash.com/premium_photo-1664360970485-99ec77c55787?fm=jpg&q=60&w=3000&auto=format&fit=crop');
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    min-height: 100vh;
-    color: white;
-  }
-</style>
-</head>
-<body>
-    <h1>مرحباً بكم في موقعي</h1>
-</body>
-</html>
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <title>موقعي للسكربتات</title>
-  <style>
-    body {
-      background-image: url('https://plus.unsplash.com/premium_photo-1664360970485-99ec77c55787?fm=jpg&q=60&w=3000&auto=format&fit=crop');
-      background-size: cover;
-      background-position: center;
-      background-repeat: no-repeat;
-      background-attachment: fixed;
-      min-height: 100vh;
-      color: white;
-      font-family: Arial, sans-serif;
-      text-align: center;
-      padding: 40px 15px;
-      margin: 0;
-    }
-    .script-box {
-      background-color: rgba(0, 0, 0, 0.75);
-      border: 1px solid #444;
-      border-radius: 10px;
-      padding: 15px;
-      margin: 20px auto;
-      max-width: 600px;
-      text-align: left;
-      direction: ltr;
-    }
-    .script-title {
-      color: #00aaff;
-      font-size: 18px;
-      margin-bottom: 10px;
-      text-align: right;
-      direction: rtl;
-    }
-    pre {
-      background-color: #111;
-      padding: 12px;
-      border-radius: 6px;
-      overflow-x: auto;
-      color: #00ff88;
-      font-size: 14px;
-      margin: 0 0 10px 0;
-    }
-    button {
-      background-color: #00aaff;
-      color: white;
-      border: none;
-      padding: 8px 16px;
-      border-radius: 5px;
-      cursor: pointer;
-      font-size: 14px;
-      font-weight: bold;
-    }
-    button:active {
-      background-color: #0077cc;
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مراجعة Xbox Series X و Series S</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #121212;
+            color: #e0e0e0;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+        header {
+            background-color: #1f1f1f;
+            color: #00ff00;
+            text-align: center;
+            padding: 2rem 1rem;
+            border-bottom: 4px solid #00ff00;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 20px auto;
+            padding: 0 20px;
+        }
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1621259184560-6b19a2e6377e?auto=format&fit=crop&w=1200&q=80');
+            background-size: cover;
+            background-position: center;
+            padding: 50px 20px;
+            text-align: center;
+            border-radius: 8px;
+            margin-bottom: 30px;
+        }
+        .device-section {
+            background-color: #181818;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 40px;
+            border: 1px solid #333;
+        }
+        h2 {
+            color: #00ff00;
+            border-bottom: 2px solid #333;
+            padding-bottom: 10px;
+            margin-top: 20px;
+        }
+        .specs-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background-color: #1f1f1f;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        .specs-table th, .specs-table td {
+            padding: 15px;
+            text-align: right;
+            border-bottom: 1px solid #333;
+        }
+        .specs-table th {
+            background-color: #2a2a2a;
+            color: #00ff00;
+        }
+        .pros-cons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-top: 20px;
+        }
+        .pros, .cons {
+            flex: 1;
+            min-width: 280px;
+            padding: 20px;
+            border-radius: 8px;
+        }
+        .pros { background-color: #142e14; border: 1px solid #008000; }
+        .cons { background-color: #2e1414; border: 1px solid #800000; }
+        .pros h3 { color: #00ff00; margin-top: 0; }
+        .cons h3 { color: #ff4d4d; margin-top: 0; }
+        .verdict {
+            background-color: #262626;
+            padding: 20px;
+            border-radius: 8px;
+            border-right: 5px solid #00ff00;
+            margin-top: 25px;
+        }
+        .price {
+            font-size: 1.4rem;
+            font-weight: bold;
+            color: #00ff00;
+            text-align: center;
+            margin: 15px 0;
+            background: #222;
+            padding: 10px;
+            border-radius: 6px;
+        }
+    </style>
 </head>
 <body>
 
-  <h1>مرحباً بكم في موقعي</h1>
+<header>
+    <h1>مُراجعات أجهزة Xbox الجيل الجديد</h1>
+</header>
 
-  <div class="script-box">
-    <div class="script-title">السكربت الأول:</div>
-    <pre><code id="script1">loadstring(game:HttpGet("https://pastefy.app/u7GqX8fm/raw"))()</code></pre>
-    <button onclick="copyCode('script1', this)">نسخ السكربت</button>
-  </div>
+<div class="container">
+    <div class="hero">
+        <h1>مقارنة شاملة: Xbox Series X و Xbox Series S</h1>
+        <p>نظرة تفصيلية على المواصفات، الأسعار، والمميزات لكل جهاز</p>
+    </div>
 
-  <div class="script-box">
-    <div class="script-title">السكربت الثاني (15X LUCK):</div>
-    <pre><code id="script2">loadstring(game:HttpGet("
+    <!-- قسم Xbox Series X -->
+    <div class="device-section">
+        <h2>أولاً: مراجعة Xbox Series X (وحش الألعاب)</h2>
+        <div class="price">السعر التقريبي: 499 دولار أمريكي</div>
+
+        <table class="specs-table">
+            <tr>
+                <th>المكون</th>
+                <th>المواصفات</th>
+            </tr>
+            <tr>
+                <td>المعالج</td>
+                <td>8 أنوية بتردد 3.8 جيجاهرتز Custom Zen 2 CPU</td>
+            </tr>
+            <tr>
+                <td>معالج الرسوميات</td>
+                <td>12 TFLOPS, 52 CUs 1.825 GHz Custom RDNA 2 GPU</td>
+            </tr>
+            <tr>
+                <td>الذاكرة العشوائية</td>
+                <td>16 جيجابايت GDDR6</td>
+            </tr>
+            <tr>
+                <td>سعة التخزين</td>
+                <td>1 تيرابايت Custom NVMe SSD</td>
+            </tr>
+            <tr>
+                <td>دقة العرض المستهدفة</td>
+                <td>4K حقيقي مع دعم يصل إلى 120 إطار في الثانية</td>
+            </tr>
+        </table>
+
+        <div class="pros-cons">
+            <div class="pros">
+                <h3>المميزات</h3>
+                <ul>
+                    <li>أداء خارق ودعم حقيقي لدقة 4K.</li>
+                    <li>سرعة فائقة في تحميل الألعاب بفضل قرص SSD.</li>
+                    <li>يحتوي على قارئ أقراص (Blu-ray) للألعاب الفيزيائية.</li>
+                    <li>هدوء تام أثناء التشغيل وتبريد ممتاز.</li>
+                </ul>
+            </div>
+            <div class="cons">
+                <h3>العيوب</h3>
+                <ul>
+                    <li>حجم الجهاز كبير وثقيل نسبياً.</li>
+                    <li>سعره مرتفع مقارنة بنسخة Series S.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="verdict">
+            <h3>الخلاصة ورأي الموقع</h3>
+            <p>يعتبر الخيار الأقوى للاعبين الباحثين عن أعلى أداء رسومي ودقة 4K حقيقية مع إمكانية تشغيل الأقراص.</p>
+        </div>
+    </div>
+
+    <!-- قسم Xbox Series S -->
+    <div class="device-section">
+        <h2>ثانياً: مراجعة Xbox Series S (الأداء الاقتصادي)</h2>
+        <div class="price">السعر التقريبي: 299 دولار أمريكي</div>
+
+        <table class="specs-table">
+            <tr>
+                <th>المكون</th>
+                <th>المواصفات</th>
+            </tr>
+            <tr>
+                <td>المعالج</td>
+                <td>8 أنوية بتردد 3.6 جيجاهرتز Custom Zen 2 CPU</td>
+            </tr>
+            <tr>
+                <td>معالج الرسوميات</td>
+                <td>4 TFLOPS, 20 CUs 1.565 GHz Custom RDNA 2 GPU</td>
+            </tr>
+            <tr>
+                <td>الذاكرة العشوائية</td>
+                <td>10 جيجابايت GDDR6</td>
+            </tr>
+            <tr>
+                <td>سعة التخزين</td>
+                <td>512 جيجابايت Custom NVMe SSD</td>
+            </tr>
+            <tr>
+                <td>دقة العرض المستهدفة</td>
+                <td>1440p (2K) مع دعم يصل إلى 120 إطار في الثانية</td>
+            </tr>
+        </table>
+
+        <div class="pros-cons">
+            <div class="pros">
+                <h3>المميزات</h3>
+                <ul>
+                    <li>سعر اقتصادي جداً مقارنة بأداء الجيل الجديد.</li>
+                    <li>حجم صغير جداً وخفيف يسهل تنقله ووضعه في أي مكان.</li>
+                    <li>مثالي جداً مع خدمة Game Pass.</li>
+                    <li>أوقات تحميل سريعة بفضل SSD.</li>
+                </ul>
+            </div>
+            <div class="cons">
+                <h3>العيوب</h3>
+                <ul>
+                    <li>سعة التخزين الداخلية صغيرة (المتاح الفعلي حوالي 364 جيجابايت).</li>
+                    <li>لا يحتوي على قارئ أقراص (رقمي بالكامل).</li>
+                    <li>لا يدعم دقة 4K حقيقية في الألعاب الثقيلة.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="verdict">
+            <h3>الخلاصة ورأي الموقع</h3>
+            <p>أفضل صفقة اقتصادية لدخول الجيل الجديد بأقل تكلفة، ومناسب تماماً للشاشات بدقة 1080p أو 1440p.</p>
+        </div>
+    </div>
+
+</div>
+
+</body>
+  </html>
+  
